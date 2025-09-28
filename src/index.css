@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: hsl(0 0% 98%);
+  --text: hsl(222.2 47.4% 11.2%);
+  --muted: hsl(220 8.9% 46.5%);
+  --accent: hsl(208.8 93.2% 40.6%);
+  --primary: hsl(222.2 47.4% 11.2%);
+  --surface: hsl(210 40% 96.1%);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
